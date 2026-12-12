@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn to spot phishing, protect accounts, and keep your devices updated.">
+    <title>Cyber Basics | Learn</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/custom.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="page-width header-content">
+            <a class="site-brand" href="index.html">Cyber Basics</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="learn.html" aria-current="page">Learn</a></li>
+                    <li><a href="checklist.html">Checklist</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-width" id="main-content">
+        <header class="intro">
+            <h1>Cybersecurity Basics</h1>
+        </header>
+
+        <section class="lesson" id="phishing">
+            <h2>Spot phishing</h2>
+            <p>Phishing messages impersonate people or organizations to get you to share information, open an attachment, or follow a link.</p>
+            <ul>
+                <li>Look for unexpected requests, pressure to act immediately, or an unfamiliar sender address.</li>
+                <li>Verify the request using a website or contact method you already trust.</li>
+                <li>Use your email client’s report-phishing option or contact campus IT.</li>
+            </ul>
+            <a href="https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams">FTC phishing guide</a>
+        </section>
+
+        <section class="lesson" id="quiz" aria-labelledby="quiz-title">
+            <h2 id="quiz-title">Would You Click?</h2>
+            <div class="quiz-layout">
+                <div>
+                    <p class="example"><strong>From: Campus Email Support</strong><br>“Your student mailbox will close today. Sign in through this message to keep your account.”</p>
+                    <form id="phishing-quiz" hidden>
+                        <fieldset>
+                            <legend>What should you do first?</legend>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="answer" id="answer-click" value="click" required>
+                                <label class="form-check-label" for="answer-click">Sign in through the email link.</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="answer" id="answer-reply" value="reply">
+                                <label class="form-check-label" for="answer-reply">Reply to the sender to ask if it’s real.</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="answer" id="answer-verify" value="verify">
+                                <label class="form-check-label" for="answer-verify">Open your school’s IT website directly.</label>
+                            </div>
+                        </fieldset>
+                        <button class="btn btn-primary mt-3" type="submit">Check answer</button>
+                        <p class="quiz-feedback" id="quiz-feedback" role="status"></p>
+                    </form>
+                    <details id="quiz-fallback">
+                        <summary>Show the answer</summary>
+                        <p>Open your school’s IT website directly or call the help desk using its published number.</p>
+                    </details>
+                </div>
+                <img class="quiz-image" src="img/phone.jpg" alt="A person holding a phone next to an open laptop" width="1000" height="667" loading="lazy">
+            </div>
+        </section>
+
+        <section class="lesson" id="accounts">
+            <h2>Protect your accounts</h2>
+            <p>A reused password can put several accounts at risk if one service exposes it. A password manager can generate and store a long, unique password for each account.</p>
+            <ul>
+                <li>Start with your school email and primary personal email. They often receive password reset links for other accounts.</li>
+                <li>Enable multifactor authentication (MFA) wherever available. Use a passkey or a security key when your account supports one.</li>
+                <li>Deny unexpected sign-in prompts and check recent activity from the service’s official app or website.</li>
+            </ul>
+        </section>
+
+        <section class="lesson" id="devices">
+            <h2>Keep devices up to date</h2>
+            <p>Software updates fix security weaknesses as well as bugs. Enable automatic updates for your operating system, browser, and apps.</p>
+            <ul>
+                <li>Check for pending updates in your device’s settings or the official app store.</li>
+                <li>Restart when prompted so pending updates can finish installing.</li>
+            </ul>
+        </section>
+
+        <a class="btn btn-outline-primary" href="checklist.html">Open the security checklist</a>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-width">
+            <a href="https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf">CISA Secure Our World</a>
+        </div>
+    </footer>
+</body>
+</html>
